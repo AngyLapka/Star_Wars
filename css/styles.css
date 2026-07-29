@@ -4,15 +4,20 @@
     margin: 0;
 }
 
+:root {
+    --primary-color: #eedb00;
+    --secondary-color: 60, 69, 67;
+}
+
 body {
     font-family: "Poller One", sans-serif;
     background-image: url("../images/sky.jpg");
-    color: #eedb00;
+    color: var(--primary-color);
     background-attachment: fixed;
 }
 
 header, footer {
-    background-color: rgba(60, 69, 67, 0.6);
+    background-color: rgba(var(--secondary-color), 0.6);
 }
 
 header {
@@ -51,19 +56,22 @@ nav ul {
 .right {
     float: right;
     width: 50%;
-    border: 1px solid #eedb00;
+    border: 1px solid var(--primary-color);
     border-radius: 0 0 16px 16px;
-    margin: 0.3rem 0 0 0.6rem;
+    margin: 0.3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
 
 .right img {
-    float: left;
     width: 33%;
-    margin: calc(1% / 6);
+    margin: 1px 0;
 }
 
 .right > h2 {
     text-align: center;
+    flex-basis: 100%;
 }
 
 .far-galaxy {
@@ -78,7 +86,7 @@ nav ul {
 }
 
 .rounded-bottom-right {
-    border-bottom-right-radius: 14px;
+    border-bottom-right-radius: 16px;
 }
 
 footer {
